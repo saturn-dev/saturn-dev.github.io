@@ -887,7 +887,7 @@ productModal.onclick  = e => {
 };
 
 function kakobuyLink(raw) {
-  return `https://www.kakobuy.com/item/details?url=${encodeURIComponent(raw)}&affcode=deepinmycloset`;
+  return `https://item2.kakobuy.com/item/details?url=${encodeURIComponent(raw)}&affcode=deepinmycloset`;
 }
 
 function openProductModal(p) {
